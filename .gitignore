@@ -1,0 +1,5 @@
+# Ignore the database and uploaded PDFs
+data/
+
+# Ignore secret API keys
+.env
